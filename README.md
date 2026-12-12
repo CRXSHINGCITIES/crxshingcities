@@ -20,7 +20,7 @@ $\large\color{#7F88A0}{\textsf{⬲ misc:}}$ i'm autistic among other things and 
 
 <p align="center"> $\tiny\color{#5E5E5E}{\textsf{⋆⁺₊⋆ ━━━━━━━━━━━━━━━━⊱༒︎ • ༒︎⊰━━━━━━━━━━━━━━━━ ⋆⁺₊⋆}}$<br />
   
-$\large\color{#7F88A0}{\textsf{⬲ ponytown notes:}}$ generally i sit as my favs or my own OCs! if you see me as a character NOT listed above, it's likely because i'm sitting with one of my friends who desires that character carnally. i'll do anything for my friends. i'm usually offtab, feel free to whisper me!
+$\large\color{#7F88A0}{\textsf{⬲ ponytown notes:}}$ generally i sit as my favs or my own OCs! if you see me as a character NOT listed above, it's likely because i'm sitting with one of my friends who desires that character carnally. i'll do anything for my friends and i love roleplaying as e-daters. i'm usually offtab, feel free to whisper me!
 
 $\large\color{#7F88A0}{\textsf{⬲ ponytown boundaries:}}$ i LOVE sitting w people! i might not notice immediately when someone sits by me, but C+H is always cool with me! i do hide people liberally though, usually 24h! i will block people if i'm annoyed enough ! the online experience is meant to be curated and i do so frequently
 
